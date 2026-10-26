@@ -45,7 +45,7 @@ post-LC morbidity prediction. Possibly, the computational power of ML cannot be
 realized in limited datasets."
 summary: ""
 
-tags: ["artificial intelligence", "colorectal surgery", "laparoscopic colectomy", "machine learning", "prediction models"]
+tags: ["colorectal surgery", "laparoscopic colectomy", "artificial intelligence", "machine learning", "predictive modeling", "postoperative complications"]
 featured: false
 
 # Links

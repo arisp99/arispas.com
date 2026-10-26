@@ -67,7 +67,7 @@ performance, but further research is warranted.
 "
 summary: ""
 
-tags: []
+tags: ["autologous breast reconstruction", "plastic surgery", "artificial intelligence", "machine learning", "predictive modeling", "postoperative complications"]
 featured: false
 
 # Links

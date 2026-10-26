@@ -53,7 +53,7 @@ care to improve their mental health preoperatively and ensure better
 patient-reported outcomes following surgery."
 summary: ""
 
-tags: ["total hip arthroplasty", "THA", "mental health", "physical function", "PROM", "PROMIS", "post-operative outcome"]
+tags: ["total hip arthroplasty", "mental health", "physical function", "patient-reported outcomes", "postoperative outcomes"]
 featured: false
 
 # Links

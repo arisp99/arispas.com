@@ -45,7 +45,7 @@ literature. We show significant differences in the estimated COI globally
 between continents and a weak relationship between malaria prevalence and COI."
 summary: ""
 
-tags: ["complexity of infection", "COI", "malaria", "estimation", "optimization", "allele frequencies"]
+tags: ["malaria", "complexity of infection", "genomics", "bioinformatics", "allele frequencies", "statistical estimation"]
 featured: false
 
 # Links

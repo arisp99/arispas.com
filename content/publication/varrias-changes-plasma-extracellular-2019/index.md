@@ -68,7 +68,7 @@ Further validation in complimentary datasets is needed.
 "
 summary: ""
 
-tags: ["heart failure", "HF", "ventricular remodeling", "exRNA"]
+tags: ["heart failure", "ventricular remodeling", "extracellular RNA", "biomarkers", "predictive modeling"]
 featured: false
 
 # Links

@@ -59,7 +59,7 @@ will achieve clinically meaningful improvements in physical function much
 earlier than previously believed."
 summary: ""
 
-tags: ["total joint arthroplasty", "TJA", "MCID", "PROMs", "mental health"]
+tags: ["total hip arthroplasty", "surgical approach", "minimal clinically important difference", "patient-reported outcomes", "physical function", "time-to-event analysis"]
 featured: false
 
 # Links

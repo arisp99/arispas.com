@@ -58,7 +58,7 @@ promising result suggests that these models can be highly useful for resource
 allocation in hospitals."
 summary: ""
 
-tags: ["coronavirus", "COVID-19", "mortality", "machine learning", "predictive modeling", "regression", "logistic regression", "support vector machine"]
+tags: ["COVID-19", "mortality", "artificial intelligence", "machine learning", "predictive modeling", "logistic regression"]
 featured: false
 
 # Links

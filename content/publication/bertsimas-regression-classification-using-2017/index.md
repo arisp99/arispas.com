@@ -35,7 +35,7 @@ summary: ""
 
 publication: "*2017 IEEE MIT Undergraduate Research Technology Conference (URTC)*"
 
-tags: ["classification","regression", "decision trees", "classification and regression trees", "CART", "optimal decision trees", "head injuries", "CT imaging"]
+tags: ["artificial intelligence", "decision trees", "mixed-integer optimization", "computed tomography", "pediatric head injury"]
 featured: false
 
 # Links

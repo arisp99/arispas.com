@@ -21,7 +21,7 @@ publication_short: ""
 abstract: ""
 summary: ""
 
-tags: ["total knee arthroplasty", "TKA", "mental health", "physical function", "PROM", "PROMIS", "post-operative outcome"]
+tags: ["total knee arthroplasty", "mental health", "physical function", "patient-reported outcomes", "postoperative outcomes"]
 featured: false
 
 # Links

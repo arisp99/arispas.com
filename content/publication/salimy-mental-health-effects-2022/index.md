@@ -57,7 +57,7 @@ patients than pTKA patients. Patients who underwent rTJA had lower MCID-I rates,
 higher MCID-W rates, and lower PROM scores despite less influence from a MHD."
 summary: ""
 
-tags: ["total joint arthroplasty", "TJA", "total hip arthroplasty", "THA", "total knee arthroplasty", "TKA", "mental health", "physical function", "minimal clinically important difference", "MCID", "PROM", "PROMIS", "post-operative outcome"]
+tags: ["total joint arthroplasty", "mental health", "minimal clinically important difference", "patient-reported outcomes", "physical function"]
 featured: false
 
 # Links

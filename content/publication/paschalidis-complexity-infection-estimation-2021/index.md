@@ -41,7 +41,7 @@ detail how our methods can be used to explore further within-sample parasite
 information, including the relatedness of parasites within mixed infections."
 summary: ""
 
-tags: ["complexity of infection", "COI", "malaria", "estimation", "optimization", "allele frequencies"]
+tags: ["malaria", "complexity of infection", "genomics", "bioinformatics", "allele frequencies", "statistical estimation"]
 featured: false
 
 # Links

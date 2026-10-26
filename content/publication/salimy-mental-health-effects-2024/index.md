@@ -60,7 +60,7 @@ lower patient-reported outcome measure scores despite less influence from a
 MHD."
 summary: ""
 
-tags: ["total joint arthroplasty", "TJA", "MCID", "PROMs", "mental health"]
+tags: ["total joint arthroplasty", "mental health", "minimal clinically important difference", "patient-reported outcomes", "physical function"]
 featured: false
 
 # Links

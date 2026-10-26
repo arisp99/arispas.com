@@ -71,7 +71,7 @@ which warrants further investigation with formal clinical trials.
 "
 summary: ""
 
-tags: []
+tags: ["peripheral nerve repair", "nerve regeneration", "nutrition", "exercise", "smoking", "systematic review"]
 featured: false
 
 # Links

@@ -59,7 +59,7 @@ relatively low and should prompt discussions on improving outcomes following
 pTKA and rTKA."
 summary: ""
 
-tags: ["total knee arthroplasty", "primary total knee arthroplasty", "revision total knee arthroplasty", "MCID", "PROMs"]
+tags: ["total knee arthroplasty", "revision total knee arthroplasty", "patient-reported outcomes", "minimal clinically important difference", "physical function"]
 featured: false
 
 # Links

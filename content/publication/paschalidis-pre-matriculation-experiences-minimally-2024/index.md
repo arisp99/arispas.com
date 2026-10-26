@@ -68,7 +68,7 @@ school may prove useful in guiding how the structure of medical education and
 formal career exploration can influence students' specialty choices."
 summary: ""
 
-tags: []
+tags: ["medical education", "medical students", "specialty choice", "prematriculation experience", "survey research", "logistic regression"]
 featured: false
 
 # Links

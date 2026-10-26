@@ -22,7 +22,7 @@ publication_short: ""
 abstract: ""
 summary: ""
 
-tags: ["neural network", "ECG", "EKG", "biological age"]
+tags: ["artificial intelligence", "deep learning", "electrocardiography", "biological age", "predictive modeling"]
 featured: false
 
 # Links

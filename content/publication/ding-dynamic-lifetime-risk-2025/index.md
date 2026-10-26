@@ -53,7 +53,7 @@ diverse data types to further boost predictive accuracy.\n\n
 "
 summary: ""
 
-tags: ["Alzheimer's disease", "cognitive assessment", "dynamic risk prediction"]
+tags: ["Alzheimer's disease", "cognitive assessment", "longitudinal data", "predictive modeling", "lifetime risk"]
 featured: false
 
 # Links

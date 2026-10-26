@@ -59,7 +59,7 @@ and preferences.
 "
 summary: ""
 
-tags: ["total hip arthroplasty", "THA", "physical function", "minimal clinically important difference", "MCID", "PROM", "PROMIS", "approach", "anterior", "posterior", "time to event"]
+tags: ["total hip arthroplasty", "surgical approach", "minimal clinically important difference", "patient-reported outcomes", "physical function", "time-to-event analysis"]
 featured: false
 
 # Links

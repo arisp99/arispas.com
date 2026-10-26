@@ -58,7 +58,7 @@ postoperative scores for all PROMs after revision. Most patients reported
 improvements following pTHA, with few worsening postoperatively."
 summary: ""
 
-tags: ["total hip arthroplasty", "primary total hip arthroplasty", "revision total hip arthroplasty", "MCID", "PROMs"]
+tags: ["total hip arthroplasty", "revision total hip arthroplasty", "patient-reported outcomes", "minimal clinically important difference", "physical function"]
 featured: false
 
 # Links

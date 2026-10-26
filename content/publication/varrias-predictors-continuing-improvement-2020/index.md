@@ -57,7 +57,7 @@ improving after the 1st month of implantation, while ischemic and COPD patients
 tend to decline or stabilize depending on the surrogate."
 summary: ""
 
-tags: ["cardiac resynchronization therapy", "CRT", "cardiomyopathy", "regression"]
+tags: ["heart failure", "cardiac resynchronization therapy", "cardiomyopathy", "ventricular remodeling", "women's health", "regression analysis"]
 featured: false
 
 # Links

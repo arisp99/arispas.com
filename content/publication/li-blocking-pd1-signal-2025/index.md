@@ -67,7 +67,7 @@ provides a paradigm of target identification and confirmation for natural
 products."
 summary: ""
 
-tags: ["PD-1", "PD-L1", "immunotherapy", "SHP-2", "Pygenic Acid A"]
+tags: ["cancer immunotherapy", "immune checkpoint inhibition", "PD-1", "SHP-2", "Pygenic Acid A", "natural products"]
 featured: false
 
 # Links
