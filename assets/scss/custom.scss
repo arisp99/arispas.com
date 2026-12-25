@@ -292,6 +292,223 @@ div.alert a:hover {
 }
 
 /*************************************************
+ *  Dark Theme (Cobalt2)
+ *
+ *  The main colors are set under [dark] in data/themes/primary-cobalt2.toml. This
+ *  section covers the light colors used above and the theme's default grays.
+ **************************************************/
+
+$cobalt-navy: #15232d;
+$cobalt-blue: #193549;
+$cobalt-highlight: #1f4662;
+$cobalt-border: #234e6d;
+$cobalt-yellow: #ffc600;
+$cobalt-orange: #ff9d00;
+$cobalt-ice: #e1efff;
+$cobalt-mint: #80ffbb;
+$cobalt-pink: #ff628c;
+$cobalt-green: #a5ff90;
+$cobalt-comment: #4da9ff; // Lighter than Cobalt2's #0088ff, for contrast
+$cobalt-muted: #aaa;
+
+.dark {
+  // Let the browser use dark scrollbars and form controls
+  color-scheme: dark;
+
+  // Links
+  .article-style a,
+  .article-style aside a,
+  div.alert a {
+    border-bottom-color: $sta-dark-link;
+  }
+  .article-style a:hover,
+  .article-style aside a:hover,
+  div.alert a:hover {
+    color: $sta-dark-link-hover;
+    border-bottom-color: $sta-dark-link-hover;
+  }
+
+  // Accents
+  .portrait-title h3:first-of-type::before,
+  .portrait-title h3:first-of-type::after,
+  .fa-heart,
+  .article-style aside p::before,
+  div.alert > div:first-child::before {
+    color: $sta-dark-link;
+  }
+
+  // Secondary text
+  .portrait-title h3,
+  ul.ul-edu li .description p.institution,
+  .pub-icon,
+  .page-subtitle,
+  .article-metadata,
+  .article-metadata a,
+  .site-footer {
+    color: $cobalt-muted;
+  }
+  .text-muted {
+    color: $cobalt-muted !important;
+  }
+
+  // Cards and callouts
+  .card,
+  .card-simple {
+    background: $cobalt-blue;
+    border: unset;
+  }
+  .home-section:nth-of-type(odd) .card-simple {
+    background: $cobalt-navy;
+  }
+  .article-style aside,
+  .alert-note {
+    color: #fff;
+    background-color: $cobalt-blue;
+    border-color: $cobalt-yellow;
+  }
+
+  // Buttons
+  .btn-primary,
+  .btn-toolbar .btn.btn-primary {
+    color: #fff;
+    background-color: $cobalt-highlight !important;
+    border-color: $cobalt-highlight !important;
+  }
+  .btn-primary:hover,
+  .btn-primary:focus,
+  .btn-toolbar .btn.btn-primary:hover,
+  .btn-toolbar .btn.btn-primary:focus,
+  .btn-toolbar .btn.btn-primary.active {
+    color: $cobalt-navy;
+    background-color: $cobalt-yellow !important;
+    border-color: $cobalt-yellow !important;
+  }
+  .btn-outline-primary {
+    color: #fff;
+    border-color: $cobalt-muted;
+  }
+  .btn-outline-primary:hover,
+  .btn-outline-primary:focus {
+    color: $cobalt-navy;
+    background-color: $cobalt-yellow;
+    border-color: $cobalt-yellow !important;
+  }
+
+  // Forms and search
+  .form-control,
+  select {
+    color: #fff;
+    background-color: $cobalt-blue;
+    border-color: $cobalt-border;
+  }
+  .form-control::placeholder {
+    color: $cobalt-muted;
+  }
+  .form-control:focus {
+    background-color: $cobalt-blue;
+    border-color: $cobalt-yellow;
+    box-shadow: 0 0 0 0.2rem rgba($cobalt-yellow, 0.35);
+  }
+  .home-section:nth-of-type(odd) .form-control {
+    background-color: $cobalt-navy;
+  }
+
+  // Menus
+  .dropdown-item:hover,
+  .dropdown-item:focus {
+    background-color: $cobalt-highlight !important;
+  }
+  .dropdown-item-active,
+  .dropdown-item-active:hover {
+    color: $cobalt-yellow !important;
+  }
+  .pagination li > a,
+  .pagination li > span {
+    background-color: $cobalt-blue;
+    border-color: $cobalt-border;
+  }
+
+  // Tables
+  table > tbody > tr:nth-child(odd) > td,
+  table > tbody > tr:nth-child(odd) > th {
+    background-color: $cobalt-blue;
+  }
+  table > tbody > tr:hover > td,
+  table > tbody > tr:hover > th {
+    background-color: $cobalt-highlight;
+  }
+
+  // Code
+  pre,
+  code,
+  .hljs {
+    color: #fff;
+    background-color: $cobalt-blue;
+  }
+  pre {
+    border-color: $cobalt-blue;
+  }
+  .hljs-comment,
+  .hljs-quote {
+    color: $cobalt-comment;
+  }
+  .hljs-keyword,
+  .hljs-selector-tag,
+  .hljs-built_in,
+  .hljs-meta {
+    color: $cobalt-orange;
+  }
+  .hljs-title,
+  .hljs-section,
+  .hljs-attr,
+  .hljs-name {
+    color: $cobalt-yellow;
+  }
+  .hljs-string,
+  .hljs-regexp,
+  .hljs-addition {
+    color: $cobalt-green;
+  }
+  .hljs-number,
+  .hljs-literal,
+  .hljs-symbol {
+    color: $cobalt-pink;
+  }
+  .hljs-type {
+    color: $cobalt-mint;
+  }
+  .hljs-variable,
+  .hljs-params {
+    color: $cobalt-ice;
+  }
+
+  // Copy button
+  .clipboard-button {
+    background-color: $cobalt-highlight;
+    border-color: $cobalt-border;
+  }
+  .clipboard-button:hover {
+    background-color: $cobalt-border;
+  }
+  .clipboard-button > svg,
+  .clipboard-button:hover > svg {
+    fill: #fff;
+  }
+
+  // White backing so dark lines in transparent images stay visible
+  .article-style img,
+  .media.stream-item img,
+  .medium-zoom-image {
+    background-color: #fff;
+  }
+
+  // Image zoom
+  &.medium-zoom--opened .medium-zoom-overlay {
+    background: $sta-dark-background !important;
+  }
+}
+
+/*************************************************
  *  Reduced Motion
  **************************************************/
 

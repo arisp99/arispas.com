@@ -5,8 +5,8 @@
 
 # Appearance
 
-theme: "primary"
-day_night: false
+theme: "primary-cobalt2"
+day_night: true
 font: "custom_fonts"
 font_size: L
 

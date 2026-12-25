@@ -6,3 +6,13 @@
   crossorigin="anonymous"
   referrerpolicy="no-referrer"
 >
+
+<!-- Start new visitors on the light theme. Wowchemy's own default is to follow the
+     device setting. Modes: 0 = light, 1 = dark, 2 = automatic. -->
+<script>
+  try {
+    if (localStorage.getItem("wcTheme") === null) {
+      localStorage.setItem("wcTheme", "0");
+    }
+  } catch (e) {}
+</script>

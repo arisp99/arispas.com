@@ -47,10 +47,10 @@
   translation: Display preferences
 
 - id: theme_light
-  translation: Light
+  translation: Primary
 
 - id: theme_dark
-  translation: Dark
+  translation: Cobalt2
 
 - id: theme_auto
   translation: Automatic
