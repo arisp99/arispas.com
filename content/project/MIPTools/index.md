@@ -17,7 +17,7 @@ links:
   - icon: book-open
     icon_pack: fas
     name: Website
-    url: https://bailey-lab.github.io/MIPTools/
+    url: https://miptools.readthedocs.io/
   - icon: github
     icon_pack: fab
     name: Code

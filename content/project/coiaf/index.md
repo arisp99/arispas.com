@@ -58,18 +58,40 @@ devtools::install_github("bailey-lab/coiaf")
 
 ## Usage
 
-Please consult the [example real data
-vignette](https://github.com/bailey-lab/coiaf/blob/main/analysis/vignettes/example_real_data.Rmd)
-for a primer on how to run real data using `coiaf`. For a description of
-how the estimation methods work, please consult the [example coi
-prediction
-vignette](https://github.com/bailey-lab/coiaf/blob/main/analysis/vignettes/example_coi_prediction.Rmd).
+`coiaf` estimates the COI one sample at a time. For each sample, it needs a data
+frame with one row per locus and two columns:
 
-<!-- In order to run real data, please refer to the Articles drop down menu. Several -->
-<!-- articles are provided which detail how the algorithm works, how data was  -->
-<!-- simulated to test the algorithm, and importantly how to run real data. -->
-<!-- A short example on running real data is included and outlines the necessary -->
-<!-- data structure as well as the commands to run. -->
+- `wsmaf`: the within-sample minor allele frequency
+- `plmaf`: the population-level minor allele frequency
+
+The package includes `example_real_data`, a matrix of within-sample allele
+frequencies with samples as rows and loci as columns. Averaging each locus
+across samples gives the population-level frequencies:
+
+```r
+library(coiaf)
+
+plmaf <- colMeans(example_real_data, na.rm = TRUE)
+
+# Prepare the first sample, dropping loci with missing data
+sample_1 <- data.frame(wsmaf = example_real_data[1, ], plmaf = plmaf)
+sample_1 <- tidyr::drop_na(sample_1)
+```
+
+You can then estimate the COI as either a whole number or a continuous value:
+
+```r
+# Discrete estimate
+compute_coi(sample_1, data_type = "real")
+
+# Continuous estimate
+optimize_coi(sample_1, data_type = "real")
+```
+
+For a full walkthrough, including how to process many samples at once, see the
+[real data example](https://bailey-lab.github.io/coiaf/articles/example_real_data.html).
+All functions are documented in the [package
+reference](https://bailey-lab.github.io/coiaf/reference/index.html).
 
 ### Development
 
