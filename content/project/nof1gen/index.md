@@ -4,6 +4,8 @@ date: "2016-04-27T00:00:00Z"
 show_date: false
 external_link: ""
 summary: Analysis of N of 1 clinical trials.
+image:
+  alt_text: "Row of seven identical figures with a spotlight on one, representing a single-patient trial."
 tags:
 - R Package
 links:

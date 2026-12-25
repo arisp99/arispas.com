@@ -10,6 +10,7 @@ selected: true
 image:
   focal_point: ""
   preview_only: no
+  alt_text: "The letters OOP with a cartoon robot holding a cup of coffee and a detective with a magnifying glass standing on top."
 
 categories:
   - Blogs
@@ -162,7 +163,7 @@ plot.class3 <- function(x) {
 We can witness this in action with our class `mut_prev`. When we call `plot()`
 a custom plot specific to only our class is generated!
 
-```{r plot class}
+```{r plot class, fig.alt = "Bar chart of mutation prevalence by amino acid change. The two atp6 mutations have prevalences of about 0.73 and 0.60. The eight crt mutations range from about 0.36 for Ala220Ser to 0.86 for Lys76Thr."}
 plot(prevalence)
 ```
 

@@ -32,4 +32,4 @@ links:
     url: https://github.com/arisp99/r-with-git
 ---
 
-![Title slide](title-slide.png)
+![Title slide of the presentation R With Git and Github by Aris Paschalidis, September 2021](title-slide.png)

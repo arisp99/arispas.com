@@ -11,6 +11,7 @@ image:
   Commons](https://commons.wikimedia.org/wiki/File:Maize_DNA_mosaic_(angled_detail).jpg)."
   focal_point: "Smart"
   preview_only: false
+  alt_text: "Close-up of a mosaic made from yellow, red, white, and blue-gray corn kernels."
 tags:
 - Genomics
 - R Package

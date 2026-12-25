@@ -11,6 +11,7 @@ image:
   [abc7news](https://abc7news.com/bay-area-covid-19-vaccination-data-lowest-vaccinated-rate-solano-county/10917940/)."
   focal_point: "Smart"
   preview_only: false
+  alt_text: "Map of California divided into small regions shaded in light to dark blue."
 tags:
 - R Package
 links:

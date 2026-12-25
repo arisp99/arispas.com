@@ -10,6 +10,7 @@ image:
   caption: "Photo by [UCI](https://archive.ics.uci.edu/ml/datasets.php)."
   focal_point: "Smart"
   preview_only: false
+  alt_text: "UCI Machine Learning Repository logo with a line drawing of an anteater."
 tags:
 - Julia
 - package

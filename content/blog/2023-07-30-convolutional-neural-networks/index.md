@@ -30,7 +30,7 @@ layers of neurons, including one or more *hidden layers* between the input and
 output layers. These networks are often referred to as **deep neural networks**,
 given their multiple hidden layers.
 
-{{< figure src="featured.png" caption="Deep Neural Network Example" width="400" >}}
+{{< figure src="featured.png" alt="Diagram of a neural network with three input nodes, four hidden nodes, and two output nodes, with arrows connecting each layer to the next." caption="Deep Neural Network Example" width="400" >}}
 
 As was previously mentioned, when a neuron receives input from the previous
 layer, it performs a mathematical computation on its inputs. The simplest
@@ -53,7 +53,7 @@ extract isolated features. Having extracted features from the data, another
 common step is to *subsample* or *pool* the data to reduce the computational
 complexity of the data, making the network more robust.
 
-{{< figure src="cnn-example.png" caption="Convolutional Neural Network Example" >}}
+{{< figure src="cnn-example.png" alt="Diagram of a convolutional neural network: an input image passes through alternating convolution and subsampling layers that produce feature maps, then a fully connected layer and the output." caption="Convolutional Neural Network Example" >}}
 
 ### Challenges of Multilayered Networks
 

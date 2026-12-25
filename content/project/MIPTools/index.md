@@ -11,6 +11,8 @@ tags:
 - Python
 - Singularity
 - Container
+image:
+  alt_text: "Diagram of the molecular inversion probe workflow: a probe anneals to target DNA, the gap is filled, unreacted probes are removed, and the captured target is amplified by PCR and identified by hybridization or sequencing."
 links:
   - icon: book-open
     icon_pack: fas

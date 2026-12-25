@@ -9,6 +9,8 @@ tags:
 - Malaria
 - Genomics
 - R Package
+image:
+  alt_text: "Illustration of a mosquito on skin with green parasite-like spheres floating above it."
 links:
   - icon: book-open
     icon_pack: fas

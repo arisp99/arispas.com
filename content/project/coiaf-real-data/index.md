@@ -11,6 +11,7 @@ image:
   caption: "Photo by [MalariaGEN](https://twitter.com/malariagenomics)."
   focal_point: "Smart"
   preview_only: false
+  alt_text: "MalariaGEN banner reading: Plasmodium falciparum open access genomic data, Pf6, more than 7,000 parasites from 29 countries."
 tags:
 - Malaria
 - Genomics

@@ -10,6 +10,7 @@ selected: true
 image:
   focal_point: ""
   preview_only: no
+  alt_text: "The letters OOP with a cartoon robot holding a cup of coffee and a detective with a magnifying glass standing on top."
 
 categories:
   - Blogs
@@ -194,7 +195,7 @@ a custom plot specific to only our class is generated!
 plot(prevalence)
 ```
 
-<img src="{{< blogdown/postref >}}index_files/figure-html/plot class-1.png" width="672" />
+<img src="{{< blogdown/postref >}}index_files/figure-html/plot class-1.png" alt="Bar chart of mutation prevalence by amino acid change. The two atp6 mutations have prevalences of about 0.73 and 0.60. The eight crt mutations range from about 0.36 for Ala220Ser to 0.86 for Lys76Thr." width="672" />
 
 [^1]: The term polymorphism has been taken from [Advanced
 R](https://adv-r.hadley.nz/oo.html#oop-systems).
