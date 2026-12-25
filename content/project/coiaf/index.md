@@ -50,7 +50,7 @@ software.
 # install.packages("devtools")
 
 # Most recent release
-devtools::install_github("bailey-lab/coiaf@v0.1.0")
+devtools::install_github("bailey-lab/coiaf@v0.1.2")
 
 # Development version
 devtools::install_github("bailey-lab/coiaf")
@@ -92,8 +92,3 @@ For a full walkthrough, including how to process many samples at once, see the
 [real data example](https://bailey-lab.github.io/coiaf/articles/example_real_data.html).
 All functions are documented in the [package
 reference](https://bailey-lab.github.io/coiaf/reference/index.html).
-
-### Development
-
-Please note that this package is still under development and may be
-missing features.
