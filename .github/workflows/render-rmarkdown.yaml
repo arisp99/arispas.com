@@ -1,11 +1,17 @@
-# Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
-# Need help debugging build failures? Start at https://github.com/r-lib/actions#where-to-find-help
+# Renders changed R Markdown files to the .md files that Hugo builds from, using
+# the same blogdown settings (.Rprofile) as a local render. To re-render every
+# file, run the workflow manually from the Actions tab.
+#
+# If a post uses a new R package, add it to `packages` below.
 on:
   push:
     paths: ["content/**/*.Rmd"]
   workflow_dispatch:
 
 name: render-rmarkdown
+
+permissions:
+  contents: write
 
 jobs:
   render-rmarkdown:
@@ -14,24 +20,50 @@ jobs:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - uses: r-lib/actions/setup-pandoc@v2
 
       - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
 
-      - uses: r-lib/actions/setup-renv@v2
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          dependencies: '"hard"'
+          packages: |
+            any::blogdown
+            any::rmarkdown
+            github::bailey-lab/miplicorn
+            github::arisp99/s3examples
 
-      - name: Render Rmarkdown files
+      - name: Render R Markdown files
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
-          RMD_PATH=($(git diff --name-only ${{ github.event.before }} ${{ github.sha }} | grep '[.]Rmd$'))
-          Rscript -e 'for (f in commandArgs(TRUE)) if (file.exists(f)) rmarkdown::render(f)' ${RMD_PATH[*]}
+          # Render everything on a manual run, or when there is no earlier
+          # commit to compare with (new branch or force push).
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            mapfile -t files < <(git diff --name-only --diff-filter=d "$BEFORE" "$GITHUB_SHA" -- 'content/*.Rmd')
+          else
+            mapfile -t files < <(git ls-files -- 'content/*.Rmd')
+          fi
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No R Markdown files to render"
+            exit 0
+          fi
+          Rscript -e 'blogdown::build_site(run_hugo = FALSE, build_rmd = commandArgs(TRUE))' "${files[@]}"
 
       - name: Commit results
         run: |
           git config --local user.name "$GITHUB_ACTOR"
           git config --local user.email "$GITHUB_ACTOR@users.noreply.github.com"
-          git commit ${RMD_PATH[*]/.Rmd/.md} -m 'Re-build Rmarkdown files' || echo "No changes to commit"
-          git push origin || echo "No changes to commit"
+          git add content
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Re-build R Markdown files"
+            git push
+          fi
